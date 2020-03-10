@@ -56,37 +56,30 @@ Bất kỳ tài khoản admin nào cũng thực hiện được các tính năng
 Tương tự như phần Slider
 
 * **Danh sách** : Thông tin về Icon Client gồm hình ảnh, tên, Url của client đó
-    * **Edit** : Dùng để thay đổi hình ảnh, tiêu đề banner, thứ tự hiển thị, Url của client đó. Cách thực hiện tương tự phần slider
+    * **Edit** : Dùng để thay đổi hình ảnh, thứ tự hiển thị, chế độ Active và Url của client đó. Cách thực hiện tương tự phần slider
     * **Thêm mới** xem ở phần dưới.
     * **View** : Dùng để xem chi tiết thông tin client.
     * **Delete** : Dùng để xóa nó khỏi cơ sở dữ liệu của website.
 
-<img src="https://github.com/NhonVT/GuideLine_HuynChi/blob/master/guide/slider-3.png">
+<img src="https://github.com/NhonVT/GuideLine_HuynChi/blob/master/guide/partners-3.png">
 
 <p align = "center"> <b>Hình 3</b> </p>
 
 * **Thêm mới** : Tạo icon client gồm 3 tab :Thông tin, Vietnamese , English.
   * **Tab Thông tin** : 
-    * _Ảnh Banner_ : Chọn trang để thay đổi banner.
-    * _Video_ : Chọn màu cho đoạn text trên banner.
-    * _Thứ tự banner hiển thị_ : Thứ tự Banner mong muốn.
+    * _Ảnh Icon_ : Chọn ảnh thay đổi.
+    * _Thứ tự banner hiển thị_ : Thứ tự Icon mong muốn.
     * _Cho phép hiển thị (Active)_ : Cho phép hiển thị Banner mong muốn.
-  <img src="https://github.com/NhonVT/GuideLine_HuynChi/blob/master/guide/slider-3.png">
+  <img src="https://github.com/NhonVT/GuideLine_HuynChi/blob/master/guide/partners-4.png">
 
 
 <p align = "center"> <b>Hình 4</b> </p>
 
   * **Tab Vi** : 
-    * _Tiêu đề Banner_ : Đoạn text có kích thước lớn nằm trên banner, được chú thích là **tiêu đề banner** ở **Hình 1**.
-    * _Mô tả_ : Đoạn text có kích thước nhỏ nằm trên banner, được chú thích là **mô tả banner** ở **Hình 1**.
-
+    * _Tên Client_
+    * _Url_
 
   * **Tab En** : Tương tự tab Vi, dùng để hiển thị đoạn text khi website chuyển sang tiếng Anh.
-
-<img src="https://github.com/NhonVT/GuideLine_HuynChi/blob/master/guide/slider-4.png">
-
-<p align = "center"> <b>Hình 5</b> </p>
-
 
 
 
