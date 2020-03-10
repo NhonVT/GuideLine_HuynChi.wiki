@@ -1,7 +1,7 @@
 >###  3.Banner : 
 Bất kỳ tài khoản admin nào cũng thực hiện được các tính năng này.
 <br>
-**Thay đổi banner cho trang gồm có Tiêu đề và Banner**
+**Thay đổi banner cho trang gồm có Tiêu đề, Banner, Video**
 
 <img src="https://github.com/NhonVT/GuideLine_HuynChi/blob/master/guide/Slider.png">
 
@@ -13,13 +13,13 @@ Bất kỳ tài khoản admin nào cũng thực hiện được các tính năng
 
 <p align = "center"> <b>Hình 2</b> </p>
 
-* **Danh sách** : Thông tin về banner của các trang Xu hướng, Công trình, Về chúng tôi, Trang chủ.
-    * **_Màu chữ :_** Màu của văn bản ở trên banner.
-    * **Edit** : Dùng để thay đổi banner của trang, văn bản trên banner, màu chữ của văn bản. Cách thực hiện tương tự phần **Thêm mới** xem ở phần dưới.
+* **Danh sách** : Thông tin về banner gồm tiêu đề banner và Url của tiêu đề banner đó
+    * **Edit** : Dùng để thay đổi banner của trang, tiêu đề banner, thứ tự hiển thị banner, Url của banner đó. Cách thực hiện tương tự phần admin
+    * **Thêm mới** xem ở phần dưới.
     * **View** : Dùng để xem chi tiết thông tin banner .
     * **Delete** : Dùng để xóa nó khỏi cơ sở dữ liệu của website.
 
-![](https://raw.githubusercontent.com/dathanh/hoc-git/master/guide/Screenshot-2018-3-15%20Banners.png)
+<img src="https://github.com/NhonVT/GuideLine_HuynChi/blob/master/guide/slider-2.png">
 
 <p align = "center"> <b>Hình 3</b> </p>
 
