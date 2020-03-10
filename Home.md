@@ -3,7 +3,7 @@ Bất kỳ tài khoản admin nào cũng thực hiện được các tính năng
 <br>
 **Thay đổi banner cho các trang Xu hướng, Công trình, Về chúng tôi, Trang chủ.**
 
-![](https://raw.githubusercontent.com/dathanh/hoc-git/master/guide/Screenshot-2018-3-15%20C%C3%B4ng%20Tr%C3%ACnh.png)
+<img src="https://github.com/NhonVT/GuideLine_HuynChi/blob/master/guide/Slider.png">
 
 <p align = "center"> <b>Hình 1</b> </p>
 
