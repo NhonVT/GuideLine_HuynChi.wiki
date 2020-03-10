@@ -44,6 +44,10 @@
 
      <img src="https://github.com/NhonVT/GuideLine_HuynChi/blob/master/guide/about-4.png">
 
+      và
+
+     <img src="https://github.com/NhonVT/GuideLine_HuynChi/blob/master/guide/about-5.png">
+
        + Sau khi vào mục Thoughtfulness sẽ hiển thị ra giao diện quản lý gồm:
          + Xem
          + Cập Nhật
@@ -53,5 +57,6 @@
 
      <img src="https://github.com/NhonVT/GuideLine_HuynChi/blob/master/guide/about-4-1.png">
 
-
+       + Thêm mới gồm 2 tab: **Tab để nhập thông tin, Tab ngôn ngữ Vi/En**
+     <img src="https://github.com/NhonVT/GuideLine_HuynChi/blob/master/guide/about-5-1.png">
 
