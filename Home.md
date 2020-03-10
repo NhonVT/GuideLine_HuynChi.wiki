@@ -23,30 +23,27 @@ Bất kỳ tài khoản admin nào cũng thực hiện được các tính năng
 
 <p align = "center"> <b>Hình 3</b> </p>
 
-* **Thêm mới** : Tạo banner cho 1 trang, gồm 3 tab :Thông tin, Vietnamese , English.
+* **Thêm mới** : Tạo banner cho 1 trang, gồm 3 tab :Thông tin, Vietnamese , English, Url.
   * **Tab Thông tin** : 
-    * _Vị trí_ : Chọn trang để thay đổi banner.
-    * _Màu chữ_ : Chọn màu cho đoạn text trên banner.
-    * _Hình ảnh_ : Banner mong muốn.
-
-![](https://screenshotscdn.firefoxusercontent.com/images/f6b7e59e-a5e9-4ae5-83bb-00e5d502694e.png)
+    * _Ảnh Banner_ : Chọn trang để thay đổi banner.
+    * _Video_ : Chọn màu cho đoạn text trên banner.
+    * _Thứ tự banner hiển thị_ : Thứ tự Banner mong muốn.
+    * _Cho phép hiển thị (Active)_ : Cho phép hiển thị Banner mong muốn.
+  <img src="https://github.com/NhonVT/GuideLine_HuynChi/blob/master/guide/slider-3.png">
 
 
 <p align = "center"> <b>Hình 4</b> </p>
 
-  * **Tab Vietnamese** : 
+  * **Tab Vi** : 
     * _Tiêu đề Banner_ : Đoạn text có kích thước lớn nằm trên banner, được chú thích là **tiêu đề banner** ở **Hình 1**.
     * _Mô tả_ : Đoạn text có kích thước nhỏ nằm trên banner, được chú thích là **mô tả banner** ở **Hình 1**.
 
-![](https://screenshotscdn.firefoxusercontent.com/images/0010f771-dc20-4afc-bc1e-45b8bc842d2e.png)
+
+  * **Tab En** : Tương tự tab Vi, dùng để hiển thị đoạn text khi website chuyển sang tiếng Anh.
+
+<img src="https://github.com/NhonVT/GuideLine_HuynChi/blob/master/guide/slider-4.png">
 
 <p align = "center"> <b>Hình 5</b> </p>
-
-  * **Tab English** : Tương tự tab Vietnamese, dùng để hiển thị đoạn text khi website chuyển sang tiếng Anh.
-
-![](https://screenshotscdn.firefoxusercontent.com/images/579a512b-2a1d-4438-af1e-8bbb1c7e0027.png)
-
-<p align = "center"> <b>Hình 6</b> </p>
 
 
 
