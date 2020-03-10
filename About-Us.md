@@ -29,10 +29,9 @@
       <img src="https://github.com/NhonVT/GuideLine_HuynChi/blob/master/guide/about-3.png">
 
        + Sau khi vào mục Thoughtfulness sẽ hiển thị ra giao diện quản lý gồm:
-         + Xem
-         + Cập Nhật
-         + Xóa
-         + Thêm mới:
+         + Xem: Dùng để xem thông tin chi tiết của thoughtfulness
+         + Cập Nhật: Dùng để cập nhật lại thông tin chi tiết của thoughtfulness
+         + Xóa: Dùng để xóa thông tin khỏi cơ sở dữ liệu
          + Active (Ẩn hiện theo mong muốn)
 
       <img src="https://github.com/NhonVT/GuideLine_HuynChi/blob/master/guide/about-3-1.png">
@@ -48,11 +47,10 @@
 
      <img src="https://github.com/NhonVT/GuideLine_HuynChi/blob/master/guide/about-5.png">
 
-       + Sau khi vào mục Thoughtfulness sẽ hiển thị ra giao diện quản lý gồm:
-         + Xem
-         + Cập Nhật
-         + Xóa
-         + Thêm mới:
+       + Sau khi vào mục Service sẽ hiển thị ra giao diện quản lý gồm:
+         + Xem: Dùng để xem thông tin chi tiết của Service 
+         + Cập Nhật: Dùng để cập nhật lại thông tin chi tiết của Service
+         + Xóa: Dùng để xóa thông tin khỏi cơ sở dữ liệu
          + Active (Ẩn hiện theo mong muốn)
 
      <img src="https://github.com/NhonVT/GuideLine_HuynChi/blob/master/guide/about-4-1.png">
@@ -65,12 +63,12 @@
      <img src="https://github.com/NhonVT/GuideLine_HuynChi/blob/master/guide/about-6.png">
 
        + Sau khi vào mục Thoughtfulness sẽ hiển thị ra giao diện quản lý gồm:
-         + Xem
-         + Cập Nhật
-         + Xóa
-         + Thêm mới:
-         + Thứ tự hiển thị
+         + Xem: Dùng để xem thông tin chi tiết của Staff 
+         + Cập Nhật: Dùng để cập nhật lại thông tin chi tiết của Staff 
+         + Xóa: Dùng để xóa thông tin khỏi cơ sở dữ liệu
          + Active (Ẩn hiện theo mong muốn)
+         + Thứ tự hiển thị
+
 
      <img src="https://github.com/NhonVT/GuideLine_HuynChi/blob/master/guide/about-6-1.png">
 
