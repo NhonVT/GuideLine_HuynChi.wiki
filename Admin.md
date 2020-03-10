@@ -13,7 +13,7 @@
 * Quản lý tài khoản : 
   * Sau khi đang nhập giao diện sẽ trông như thế này :
 
-  ![](https://screenshotscdn.firefoxusercontent.com/images/81df5d51-0d40-4417-a1d2-ad7f5bf95128.png)
+  <img src="https://github.com/NhonVT/GuideLine_HuynChi/blob/master/guide/after-login.png">
 
   * Bấm vào tên tài khoản ở góc trên bên phải,sẽ xuất hiện 1 bảng chọn gồm Profile và Logout. Chọn Profile đế xem thông tin tài khoản hay Logout để thoát:
 
