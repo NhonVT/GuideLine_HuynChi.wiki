@@ -60,3 +60,20 @@
        + Thêm mới gồm 2 tab: **Tab để nhập thông tin, Tab ngôn ngữ Vi/En**
      <img src="https://github.com/NhonVT/GuideLine_HuynChi/blob/master/guide/about-5-1.png">
 
+- Thay đổi phần Staff cần vào mục Service ở menu bên trái:
+
+     <img src="https://github.com/NhonVT/GuideLine_HuynChi/blob/master/guide/about-6.png">
+
+       + Sau khi vào mục Thoughtfulness sẽ hiển thị ra giao diện quản lý gồm:
+         + Xem
+         + Cập Nhật
+         + Xóa
+         + Thêm mới:
+         + Thứ tự hiển thị
+         + Active (Ẩn hiện theo mong muốn)
+
+     <img src="https://github.com/NhonVT/GuideLine_HuynChi/blob/master/guide/about-6-1.png">
+
+       + Thêm mới gồm 2 tab: **Tab để nhập thông tin, Tab ngôn ngữ Vi/En**
+     <img src="https://github.com/NhonVT/GuideLine_HuynChi/blob/master/guide/about-6-2.png">
+
