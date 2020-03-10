@@ -43,7 +43,7 @@
       + Muốn xóa user đó thì bấm vào biểu tượng này:
         <img src="https://github.com/NhonVT/GuideLine_HuynChi/blob/master/guide/adminuser-delete.png">
          * Khi bấm vào biểu tượng xóa thì sẽ có thông báo hiện lên nếu bấm vào "OK" thì user sẽ được xóa, ngược lại nếu bấm Cancel thì thao tác sẽ được hủy:
-            <img src="https://github.com/NhonVT/GuideLine_HuynChi/blob/master/guide/adminuser.png">
+            <img src="https://github.com/NhonVT/GuideLine_HuynChi/blob/master/guide/adminuser-delete-detail.png">
    * Sau khi chọn Admin User muốn thêm 1 user mới thì bấm Add Admin User:
       * Sau khi điền đầy đủ thông tin của user mới thì bấm Nút Save để lưu-tạo mới user
       * Bấm vào nút Reset thì xóa các thông tin đã điền trong các fields
