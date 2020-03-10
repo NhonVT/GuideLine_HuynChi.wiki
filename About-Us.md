@@ -25,9 +25,9 @@
      
      <img src="https://github.com/NhonVT/GuideLine_HuynChi/blob/master/guide/about-2-1.png">
 
- - Thay đổi phần Thoughtfulness cần vào mục **Thoughtfulness ** ở menu bên trái:
+ - Thay đổi phần Thoughtfulness cần vào mục Thoughtfulness ở menu bên trái:
    
-      
+      <img src="https://github.com/NhonVT/GuideLine_HuynChi/blob/master/guide/about-3.png">
 
 
 
