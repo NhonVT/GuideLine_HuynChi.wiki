@@ -47,5 +47,5 @@
    * Sau khi chọn Admin User muốn thêm 1 user mới thì bấm Add Admin User:
       * Sau khi điền đầy đủ thông tin của user mới thì bấm Nút Save để lưu-tạo mới user
       * Bấm vào nút Reset thì xóa các thông tin đã điền trong các fields
-         <img src="https://github.com/NhonVT/GuideLine_HuynChi/blob/master/guide/adminuser.png">
+         <img src="https://github.com/NhonVT/GuideLine_HuynChi/blob/master/guide/adminuser-add-detail.png">
   
