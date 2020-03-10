@@ -28,7 +28,7 @@
         <img src="https://github.com/NhonVT/GuideLine_HuynChi/blob/master/guide/adminuser2.png">
       + Muốn xem thông tin chi tiết của user thì bấm vào biểu tượng này:
         <img src="https://github.com/NhonVT/GuideLine_HuynChi/blob/master/guide/adminuser.png">
-           .Sau khi bấm vào biểu tượng xem thông tin chi tiết của user thì hiện ra giao diện gồm thông tin chi tiết của user đó và những nút chức năng như:
+           . Sau khi bấm vào biểu tượng xem thông tin chi tiết của user thì hiện ra giao diện gồm thông tin chi tiết của user đó và những nút chức năng như:
              + Thêm 1 user mới
              + Edit user hiện tại
              + Xóa user hiện tại
