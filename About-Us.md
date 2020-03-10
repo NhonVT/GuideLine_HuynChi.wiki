@@ -37,8 +37,7 @@
          + Active (Ẩn hiện theo mong muốn)
 
       <img src="https://github.com/NhonVT/GuideLine_HuynChi/blob/master/guide/about-3-1.png">
-
-       + Thêm mới gồm 2 tab: **Tab để nhập thông tin, Tab ngôn ngữ Vi/En**
-
-       <img src="https://github.com/NhonVT/GuideLine_HuynChi/blob/master/guide/about-3-2.png">
+     + Thêm mới gồm 2 tab: **Tab để nhập thông tin, Tab ngôn ngữ Vi/En**
+       
+      <img src="https://github.com/NhonVT/GuideLine_HuynChi/blob/master/guide/about-3-2.png">
 
