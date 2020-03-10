@@ -51,7 +51,7 @@
          + Thêm mới:
          + Active (Ẩn hiện theo mong muốn)
 
-      <img src="https://github.com/NhonVT/GuideLine_HuynChi/blob/master/guide/about-4-1.png">
+     <img src="https://github.com/NhonVT/GuideLine_HuynChi/blob/master/guide/about-4-1.png">
 
 
 
