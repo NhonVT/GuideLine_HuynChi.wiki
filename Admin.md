@@ -13,7 +13,7 @@
 * Quản lý tài khoản : 
   * Sau khi đang nhập giao diện sẽ trông như thế này :
 
-  <img src="https://github.com/NhonVT/GuideLine_HuynChi/blob/master/guide/after-login.png">
+  <img src="https://github.com/NhonVT/GuideLine_HuynChi/blob/master/guide/after-login-2.png">
 
   * Bấm vào tên tài khoản ở góc trên bên phải,sẽ xuất hiện 1 bảng chọn gồm Profile và Logout. Chọn Profile đế xem thông tin tài khoản hay Logout để thoát:
 
