@@ -40,3 +40,18 @@
      + Thêm mới gồm 2 tab: **Tab để nhập thông tin, Tab ngôn ngữ Vi/En**
       <img src="https://github.com/NhonVT/GuideLine_HuynChi/blob/master/guide/about-3-2.png">
 
+- Thay đổi phần Service cần vào mục Service ở menu bên trái:
+      <img src="https://github.com/NhonVT/GuideLine_HuynChi/blob/master/guide/about-4.png">
+
+       + Sau khi vào mục Thoughtfulness sẽ hiển thị ra giao diện quản lý gồm:
+         + Xem
+         + Cập Nhật
+         + Xóa
+         + Thêm mới:
+         + Active (Ẩn hiện theo mong muốn)
+
+      <img src="https://github.com/NhonVT/GuideLine_HuynChi/blob/master/guide/about-4-1.png">
+
+     + Thêm mới gồm 2 tab: **Tab để nhập thông tin, Tab ngôn ngữ Vi/En**
+      <img src="https://github.com/NhonVT/GuideLine_HuynChi/blob/master/guide/about-4-2.png">
+
