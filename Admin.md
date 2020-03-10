@@ -39,7 +39,7 @@
           * Sau khi bấm vào biểu tượng cập nhật thông tin user thì hiện ra giao diện gồm thông tin chi tiết của user và cho phép cập nhật thông tin user, ngoài ra còn có thêm 2 nút chức năng thêm và xóa user
           * Khi bấm active thì user đó được sử dụng, khi bấm vào Locked thì nếu user đó đăng nhập sai quá 5 lần thì tài khoản sẽ tự động khóa:
           * Sau khi cập nhật thông tin của user xong thì bấm Update để tiến hành lưu thông tin mới của user
-            <img src="https://github.com/NhonVT/GuideLine_HuynChi/blob/master/guide/adminuser.png">
+            <img src="https://github.com/NhonVT/GuideLine_HuynChi/blob/master/guide/adminuser-edit-detail.png">
       + Muốn xóa user đó thì bấm vào biểu tượng này:
         <img src="https://github.com/NhonVT/GuideLine_HuynChi/blob/master/guide/adminuser-delete.png">
          * Khi bấm vào biểu tượng xóa thì sẽ có thông báo hiện lên nếu bấm vào "OK" thì user sẽ được xóa:
