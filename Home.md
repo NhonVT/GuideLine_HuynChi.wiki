@@ -1,7 +1,7 @@
 >###  3.Banner : 
 Bất kỳ tài khoản admin nào cũng thực hiện được các tính năng này.
 <br>
-**Thay đổi banner cho các trang Xu hướng, Công trình, Về chúng tôi, Trang chủ.**
+**Thay đổi banner cho trang gồm có Tiêu đề và Banner**
 
 <img src="https://github.com/NhonVT/GuideLine_HuynChi/blob/master/guide/Slider.png">
 
