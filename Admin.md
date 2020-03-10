@@ -19,29 +19,35 @@
 
   <img src="https://github.com/NhonVT/GuideLine_HuynChi/blob/master/guide/after-login.png">
 
-  * Bấm vào Admin User để xem thông tin tài khoản :
-
-  * Sau khi chọn Profile thì sẽ hiện thông tin của admin như sau:
-
-  ![](https://raw.githubusercontent.com/dathanh/hoc-git/master/guide/Screenshot-2018-3-15%20Xem%20Admin%20Users.png)
-
-  * Phần đóng khung màu xanh lá là thông tin tài khoản hiện tại .Chú ý 3 nút được đóng khung đỏ ở trên:
-    * **Danh sách** : Liệt kê các tài khoản admin hiện có. Bất kì tài khoản admin nào cũng vào xem được
-    * **Chỉnh sửa** : Thay đồi thông tin tài khoản admin hiện tại. Chỉ có **tài khoàn SU** (tài khoản đăng nhập lần đâu tiền) có thể thay thông tin các tài khoản admin khác.
-    * **Xoá** : Chỉ có tài khoản SU (tài khoản đăng nhập lần đâu tiền) có thể xoá các tài khoản admin khác.
-
-      * _Khi bấm vào_ **Danh sách** :
-
-       ![](https://raw.githubusercontent.com/dathanh/hoc-git/master/guide/Screenshot-2018-3-15%20Admin%20Users.png)
-
-
-       1. **Thêm mới** : Chỉ có tài khoản SU có thể tạo ra tài khoản admin khác.
-       2. **Tìm kiếm** : Lựa chọn trạng thái để tìm kiếm tài khoản amdin theo trạng thái. Khi bấm Tìm kiếm sẽ lọc các tài khoản admin theo trạng thái **Temporary Locked** , **Suspended** ,**Đang hoạt động**
-       3. **Trạng thái** :
-          * _Temporary Locked_ : tạm khoá trong vòng 15 phút do đăng nhập sai 5 lần
-          * _Suspended_ : bị khoá vô thời hạn do SU quy định
-          * _Đang hoạt động_ : tài khoản hoạt động bình thuờng                          
-       4. **Last Login** : Lần đăng nhập gần nhất của tài khoản admin
-       5. **Edit** : Dùng để thể thay đồi thông tin tài khoản admin đang đăng nhập . Chỉ có **tài khoàn SU**  có thể thay thông tin các tài khoản admin khác.
-       6. **View** : Hiển thị thông tin tài khoản admin
-       7. **Delete** : Chỉ có tài khoản SU (tài khoản đăng nhập lần đầu tiên) có thể xoá các tài khoản admin khác.
+  * Bấm vào Admin User để xem thông tin và quản lý tài khoản:
+   <img src="https://github.com/NhonVT/GuideLine_HuynChi/blob/master/guide/adminuser.png">
+  
+  * Sau khi chọn Admin User muốn xem thông tin và quản lý các user hiện tại thì bấm vào mục List Admin Users:
+    - Ở mục này ta có thể xem và quản lý (thêm, xóa, sửa) được danh sách tất cả tài khoản user:
+      + Với button Active thì cho phép Super Admin không cho user đó sử dụng:
+        <img src="https://github.com/NhonVT/GuideLine_HuynChi/blob/master/guide/adminuser.png">
+      + Muốn xem thông tin chi tiết của user thì bấm vào biểu tượng này:
+        <img src="https://github.com/NhonVT/GuideLine_HuynChi/blob/master/guide/adminuser.png">
+           .Sau khi bấm vào biểu tượng xem thông tin chi tiết của user thì hiện ra giao diện gồm thông tin chi tiết của user đó và những nút chức năng như:
+             + Thêm 1 user mới
+             + Edit user hiện tại
+             + Xóa user hiện tại
+             + Nút quay về
+         <img src="https://github.com/NhonVT/GuideLine_HuynChi/blob/master/guide/adminuser.png">
+      + Muốn sửa thông tin của user thì bấm vào biểu tượng này:
+        <img src="https://github.com/NhonVT/GuideLine_HuynChi/blob/master/guide/adminuser.png">
+          .Sau khi bấm vào biểu tượng cập nhật thông tin user thì hiện ra giao diện gồm thông tin chi tiết của user và cho phép cập nhật thông tin user, ngoài ra còn có thêm 2 nút chức năng thêm và xóa user:
+            <img src="https://github.com/NhonVT/GuideLine_HuynChi/blob/master/guide/adminuser.png">
+          . Khi bấm active thì user đó được sử dụng, khi bấm vào Locked thì nếu user đó đăng nhập sai quá 5 lần thì tài khoản sẽ tự động khóa:
+            <img src="https://github.com/NhonVT/GuideLine_HuynChi/blob/master/guide/adminuser.png">
+          .Sau khi cập nhật thông tin của user xong thì bấm Update để tiến hành lưu thông tin mới của user
+            <img src="https://github.com/NhonVT/GuideLine_HuynChi/blob/master/guide/adminuser.png">
+      + Muốn xóa user đó thì bấm vào biểu tượng này:
+        <img src="https://github.com/NhonVT/GuideLine_HuynChi/blob/master/guide/adminuser.png">
+         .Khi bấm vào biểu tượng xóa thì sẽ có thông báo hiện lên nếu bấm vào "OK" thì user sẽ được xóa:
+            <img src="https://github.com/NhonVT/GuideLine_HuynChi/blob/master/guide/adminuser.png">
+   * Sau khi chọn Admin User muốn thêm 1 user mới thì bấm Add Admin User:
+      .Sau khi điền đầy đủ thông tin của user mới thì bấm Nút Save để lưu-tạo mới user
+      .Bấm vào nút Reset thì xóa các thông tin đã điền trong các fields
+         <img src="https://github.com/NhonVT/GuideLine_HuynChi/blob/master/guide/adminuser.png">
+  
