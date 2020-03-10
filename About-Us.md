@@ -27,13 +27,16 @@
 
  - Thay đổi phần Thoughtfulness cần vào mục Thoughtfulness ở menu bên trái:
       <img src="https://github.com/NhonVT/GuideLine_HuynChi/blob/master/guide/about-3.png">
+
        + Sau khi vào mục Thoughtfulness sẽ hiển thị ra giao diện quản lý gồm:
          + Xem
          + Cập Nhật
          + Xóa
          + Thêm mới:
          + Active (Ẩn hiện theo mong muốn)
+
       <img src="https://github.com/NhonVT/GuideLine_HuynChi/blob/master/guide/about-3-1.png">
+
      + Thêm mới gồm 2 tab: **Tab để nhập thông tin, Tab ngôn ngữ Vi/En**
       <img src="https://github.com/NhonVT/GuideLine_HuynChi/blob/master/guide/about-3-2.png">
 
