@@ -6,7 +6,9 @@
 <img src="https://github.com/NhonVT/GuideLine_HuynChi/blob/master/guide/about-0.png">
 
  - Thay đổi phần Banner đầu tiên:
+
    <img src="https://github.com/NhonVT/GuideLine_HuynChi/blob/master/guide/about-1.png">
+
    + Để thay đổi ảnh cho Banner cần đến mục Thoughtful workplaces slider cập nhật lại hình ảnh cho slider:
 
      <img src="https://github.com/NhonVT/GuideLine_HuynChi/blob/master/guide/about-1-1.png">
@@ -15,9 +17,30 @@
 
     <img src="https://github.com/NhonVT/GuideLine_HuynChi/blob/master/guide/about-1-2.png">
 
- - 
+ - Thay đổi phần Since 2003:
+    
+     <img src="https://github.com/NhonVT/GuideLine_HuynChi/blob/master/guide/about-2.png">
 
+   + Để thay đổi thông số cho cần vào mục **Experience/ Companies / Workplaces**
+     
+     <img src="https://github.com/NhonVT/GuideLine_HuynChi/blob/master/guide/about-2-1.png">
 
+- Thay đổi phần Thoughtfulness cần vào mục Thoughtfulness ở menu bên trái:
+   
+      <img src="https://github.com/NhonVT/GuideLine_HuynChi/blob/master/guide/about-3.png">
+
+      + Sau khi vào mục Thoughtfulness sẽ hiển thị ra giao diện quản lý gồm:
+         + Xem
+         + Cập Nhật
+         + Xóa
+         + Thêm mới:
+         + Active (Ẩn hiện theo mong muốn)
+
+      <img src="https://github.com/NhonVT/GuideLine_HuynChi/blob/master/guide/about-3-1.png">
+
+     + Thêm mới gồm 2 tab: **Tab để nhập thông tin, Tab ngôn ngữ Vi/En**
+       
+      <img src="https://github.com/NhonVT/GuideLine_HuynChi/blob/master/guide/about-3-2.png">
 
 
 
