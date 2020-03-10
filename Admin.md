@@ -15,10 +15,11 @@
 
   <img src="https://github.com/NhonVT/GuideLine_HuynChi/blob/master/guide/after-login-2.png">
 
-  * Bấm vào tên tài khoản ở góc trên bên phải,sẽ xuất hiện 1 bảng chọn gồm Profile và Logout. Chọn Profile đế xem thông tin tài khoản hay Logout để thoát:
+  * Bấm vào Logout góc bên phải để đăng xuất:
 
+  <img src="https://github.com/NhonVT/GuideLine_HuynChi/blob/master/guide/after-login.png">
 
-  ![](https://raw.githubusercontent.com/dathanh/hoc-git/master/guide/Screenshot-2018-3-15%20Admin%20Dashboard.png)
+  * Bấm vào Admin User để xem thông tin tài khoản :
 
   * Sau khi chọn Profile thì sẽ hiện thông tin của admin như sau:
 
