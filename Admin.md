@@ -7,5 +7,5 @@
   * Nếu mất tài khoản này hãy nhờ người quản lý database reset bảng tài khoản admin để quay trở về như đăng nhập lần đầu tiên vào trang quản lý.
 
 <p align="center">
-  <img src="https://screenshotscdn.firefoxusercontent.com/images/b2ac7c00-bed0-4c58-ae8b-6dcc9155b480.png">
+  <img src="https://github.com/NhonVT/GuideLine_HuynChi/blob/master/guide/first-signin.png">
 </p>
