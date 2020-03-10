@@ -44,7 +44,7 @@ Bất kỳ tài khoản admin nào cũng thực hiện được các tính năng
 <img src="https://github.com/NhonVT/GuideLine_HuynChi/blob/master/guide/slider-4.png">
 
 <p align = "center"> <b>Hình 5</b> </p>
->###  2.Partners :
+>###  2.Partners : 
 Bất kỳ tài khoản admin nào cũng thực hiện được các tính năng này.
 <br>
 **Thay đổi, thêm mới icon của các Client gồm có hình ảnh, tên Client, và Url dẫn về trang Client**
@@ -52,6 +52,8 @@ Bất kỳ tài khoản admin nào cũng thực hiện được các tính năng
 <img src="https://github.com/NhonVT/GuideLine_HuynChi/blob/master/guide/partners-1.png">
 
 <img src="https://github.com/NhonVT/GuideLine_HuynChi/blob/master/guide/partners-2.png">
+
+
 
 
 
