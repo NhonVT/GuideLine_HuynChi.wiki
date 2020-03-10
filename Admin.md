@@ -25,7 +25,7 @@
   * Sau khi chọn Admin User muốn xem thông tin và quản lý các user hiện tại thì bấm vào mục List Admin Users:
     - Ở mục này ta có thể xem và quản lý (thêm, xóa, sửa) được danh sách tất cả tài khoản user:
       + Với button Active thì cho phép Super Admin không cho user đó sử dụng, Search dùng để tìm kiếm user, và nút tạo mới 1 user admin:
-        <img src="https://github.com/NhonVT/GuideLine_HuynChi/blob/master/guide/adminuser.png">
+        <img src="https://github.com/NhonVT/GuideLine_HuynChi/blob/master/guide/adminuser2.png">
       + Muốn xem thông tin chi tiết của user thì bấm vào biểu tượng này:
         <img src="https://github.com/NhonVT/GuideLine_HuynChi/blob/master/guide/adminuser.png">
            .Sau khi bấm vào biểu tượng xem thông tin chi tiết của user thì hiện ra giao diện gồm thông tin chi tiết của user đó và những nút chức năng như:
