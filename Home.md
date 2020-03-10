@@ -7,7 +7,7 @@ Bất kỳ tài khoản admin nào cũng thực hiện được các tính năng
 
 <p align = "center"> <b>Hình 1</b> </p>
 
-Để thực hiện việc này chúng ta vào trang **Admin** chọn phần **Banners** ở thanh menu bên trái.
+Để thực hiện việc này chúng ta vào trang **Admin** chọn phần **Slider** ở thanh menu bên trái.
 
 ![](https://raw.githubusercontent.com/dathanh/hoc-git/master/guide/Screenshot-2018-3-15%20V%E1%BB%8B%20tr%C3%AD%20C%E1%BA%A5u%20h%C3%ACnh(2).png)
 
