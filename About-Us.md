@@ -75,3 +75,13 @@
        + Thêm mới gồm 2 tab: **Tab để nhập thông tin, Tab ngôn ngữ Vi/En**
      <img src="https://github.com/NhonVT/GuideLine_HuynChi/blob/master/guide/about-6-2.png">
 
+- Thay đổi phần Block thứ 2 ở Home page cần vào mục AboutUs ở menu bên trái:
+
+     <img src="https://github.com/NhonVT/GuideLine_HuynChi/blob/master/guide/about-7.png">
+
+     <img src="https://github.com/NhonVT/GuideLine_HuynChi/blob/master/guide/about-7-2.png">
+
+       + Thêm mới/ cập nhật cho block: cập nhật thông tin cho block cả 2 tab language Vi/En
+
+     <img src="https://github.com/NhonVT/GuideLine_HuynChi/blob/master/guide/about-7-1.png">
+
