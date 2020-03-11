@@ -18,7 +18,7 @@
 
      <img src="https://github.com/NhonVT/GuideLine_HuynChi/blob/master/guide/careers-1.png">
 
-   + Thêm mới gồm 2 tab: Tab để chọn type slider, Tab ngôn ngữ Vi/En
+   + Thêm mới gồm 2 tab: Tab nhập thông tin cho slider, Tab ngôn ngữ Vi/En
 
     <img src="https://github.com/NhonVT/GuideLine_HuynChi/blob/master/guide/careers-1-1.png">
 
