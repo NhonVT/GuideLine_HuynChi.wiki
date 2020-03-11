@@ -36,19 +36,19 @@
           5. Active (Ẩn hiện theo mong muốn) 
           
 
-     <img src="https://github.com/NhonVT/GuideLine_HuynChi/blob/master/guide/work-2-2.png">
+     <img src="https://github.com/NhonVT/GuideLine_HuynChi/blob/master/guide/careers-2-2.png">
 
 
    + Thêm mới gồm 2 tab: Tab nhập thông tin Careers, Tab ngôn ngữ Vi/En
 
-    <img src="https://github.com/NhonVT/GuideLine_HuynChi/blob/master/guide/work-2-3.png">
+    <img src="https://github.com/NhonVT/GuideLine_HuynChi/blob/master/guide/careers-2-3.png">
 
    + Xem thông tin những ứng cử viên nộp đơn xin việc thì vào mục Candidates:
           1. Xem: dùng để xem thông tin chi tiết về ứng cử viên đó
           2. Xóa: dùng để xóa thông tin ứng cử viên khỏi cơ sở dữ liệu
           3. Status: dùng để đánh dấu đã xem hay chưa xem thông tin của ứng cử viên đó
 
-    <img src="https://github.com/NhonVT/GuideLine_HuynChi/blob/master/guide/work-2-4.png">
+    <img src="https://github.com/NhonVT/GuideLine_HuynChi/blob/master/guide/careers-2-4.png">
 
  
 
