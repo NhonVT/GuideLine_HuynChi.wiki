@@ -28,7 +28,7 @@ Bất kỳ tài khoản admin nào cũng thực hiện được các tính năng
     * _Ảnh Banner_ : Chọn trang để thay đổi banner.
     * _Video_ : Chọn màu cho đoạn text trên banner.
     * _Thứ tự banner hiển thị_ : Thứ tự Banner mong muốn.
-    * _Cho phép hiển thị (Active)_ : Cho phép hiển thị Banner mong muốn.
+    * _Cho phép ẩn/hiện (Active)_ : Cho phép ẩn/hiển Banner mong muốn.
   <img src="https://github.com/NhonVT/GuideLine_HuynChi/blob/master/guide/slider-3.png">
 
 
